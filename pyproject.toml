@@ -1,0 +1,27 @@
+[project]
+name = "elorto"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Flet developer", email = "you@example.com" }
+]
+dependencies = [
+  "flet[all]>=0.70.0.dev0",
+]
+
+[dependency-groups]
+dev = [
+  "flet[all]==0.70.0.dev7031",
+]
+
+[tool.flet]
+# Docs: https://docs.flet.dev/publish
+org = "com.mycompany"
+product = "elorto"
+company = "Flet"
+copyright = "Copyright (C) 2025 by Flet"
+
+[tool.flet.app]
+path = "src"
